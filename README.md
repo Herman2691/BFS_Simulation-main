@@ -1,4 +1,5 @@
 # 🔍 Simulation BFS (Breadth-First Search) - GAMA - TP NOTÉ SMA & IA
+Réaliser Par Herman Kandolo, Wenchel Ridoré et Yvan Tchoutouo Tcheunjio
 
 ## 📋 Description
 
@@ -243,8 +244,7 @@ Ce projet est sous licence MIT. Voir le fichier `LICENSE` pour plus de détails.
 ## 📞 Contact
 
 Pour toute question ou suggestion :
-- 📧 Email : yvalttnomdecode@gmail.com
-- 🐛 Issues : https://github.com/Tchoutouo/BFS_Simulation/tree/main/.github/ISSUE_TEMPLATE
+- 📧 Email : hermankandolo@gmail.com
 
 ---
 
